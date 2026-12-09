@@ -118,9 +118,9 @@ Complete only applicable schedules:
 
 | Schedule | Trigger |
 |---|---|
-| A — Churches | Church (not every religious organization) |
-| B — Schools, Colleges, and Universities | School, college, or university; address IRS racial nondiscrimination requirements |
-| C — Hospitals and Medical Research Organizations | Hospital or medical research organization |
+| A — Churches | Primary purpose is operating a church or convention or association of churches. |
+| B — Schools, Colleges, and Universities | Primary purpose is operating a school (including a secondary school), college, or university; address IRS racial nondiscrimination requirements. |
+| C — Hospitals and Medical Research Organizations | Hospital (principal purpose or function is providing medical or hospital care or medical education or research), medical research organization operated in conjunction with a hospital, or cooperative hospital service organization described in section 501(e). |
 | D — Section 509(a)(3) Supporting Organizations | Seeking classification under section 509(a)(3) |
 | E — Effective Date | Filing more than 27 months after the end of the month of legal formation or seeking reinstatement after automatic revocation |
 | F — Low-Income Housing | Rental or ownership housing provided based on financial need |
