@@ -3,7 +3,11 @@ name: Skill QA
 on:
   pull_request:
     paths:
-      - 'skills/legal/**'
+      - 'skills/**'
+      - 'plugins/agentskills-legal/**'
+      - 'scripts/build-legal-workflow-index.js'
+      - 'scripts/legal-workflow-index.tsv'
+      - 'scripts/legal-workflow-search.test.js'
       - 'scripts/embed-skills*'
       - 'scripts/changed-skills.js'
       - 'scripts/repair-bundles*'
@@ -26,7 +30,8 @@ jobs:
         with:
           node-version: '20'
       - run: npm install --no-save --ignore-scripts @electric-sql/pglite@0.5.9 yaml@2.8.2
-      - run: node --test scripts/embed-skills.test.js scripts/repair-bundles.test.js scripts/skills-catalog.test.js
+      - run: node scripts/build-legal-workflow-index.js --check
+      - run: node --test scripts/embed-skills.test.js scripts/repair-bundles.test.js scripts/skills-catalog.test.js scripts/legal-workflow-search.test.js
 
   # ── Job 1: Fast structural validation + injection scan (Python) ────────────
   validate:
