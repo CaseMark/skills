@@ -12,12 +12,12 @@ Produces a submission-ready Form 1023 with all applicable schedules, ensuring in
 
 Collect before drafting:
 
-1. **Articles of incorporation / trust instrument** — must contain purpose and dissolution clauses
-2. **Bylaws or operating agreement**
+1. **Organizing document and amendments** — verify exempt purpose and permanent dedication of assets
+2. **Bylaws or other operating rules and amendments**, if adopted
 3. **EIN confirmation** (CP 575 or equivalent)
-4. **Financial data** — actuals for up to 3 prior years, or proposed budgets for 2 future years if pre-operational
-5. **Board/officer roster** — names, titles, addresses, compensation
-6. **Program descriptions** — all current and planned activities
+4. **Financial data** — gather actuals and projections based on the organization's age (see Part VI below)
+5. **Officer, director, and trustee roster** — names, titles, mailing addresses, compensation
+6. **Program descriptions** — past, current, and planned activities
 7. **Conflict of interest policy** (if adopted)
 8. **Related-entity information** — parent, subsidiary, affiliate, or predecessor details
 
@@ -27,71 +27,65 @@ Collect before drafting:
 - [ ] Step 1: Threshold check — verify organizing documents
 - [ ] Step 2: Draft Part I (identity) through Part X (execution)
 - [ ] Step 3: Complete applicable schedules
-- [ ] Step 4: Cross-check internal consistency
+- [ ] Step 4: Cross-check internal consistency and assemble the Pay.gov attachment
 - [ ] Step 5: Prepare cover memorandum
 ```
 
-## Part I — Organizational Identity
+## Parts I and II — Applicant Identification and Organizational Structure
 
 Extract and verify against organizing documents:
 
 | Field | Source |
 |---|---|
-| Legal name (exact match to articles) | Articles of incorporation |
+| Legal name (exact match to organizing document) | Organizing document |
 | EIN | IRS confirmation |
-| Entity type (corp / trust / assoc.) | Articles |
-| Date of formation | Articles / state filing |
+| Entity type (corporation, LLC, association, or trust) | Organizing document |
+| Date of formation | Organizing document / formation record |
 | Mailing address, contact person | Client intake |
 | Accounting period end month | Bylaws / board resolution |
 
-## Part II — Organizing Document Threshold Check
+## Part III — Required Provisions in Your Organizing Document
 
 **Flag failures before proceeding — these are blockers:**
 
-- [ ] Purpose clause limits activities to 501(c)(3) purposes (charitable, religious, educational, scientific, literary, public safety testing, amateur sports, prevention of cruelty)
-- [ ] Dissolution clause directs remaining assets to a 501(c)(3) org or government entity
-- [ ] No express authorization of non-exempt activities
+- [ ] Organizing document limits purposes to those in section 501(c)(3) and does not expressly empower the organization to engage, other than insubstantially, in activities that do not further exempt purposes.
+- [ ] Assets are permanently dedicated to a section 501(c)(3) purpose or to federal, state, or local government for a public purpose. Verify whether applicable law supplies this dedication if the document does not.
 
-If deficient, draft amendment language per Rev. Proc. 82-2 [VERIFY] and IRS model provisions before continuing.
+If deficient, draft amendments using the model clauses in the [IRS Form 1023 instructions](https://www.irs.gov/instructions/i1023). Rev. Proc. 82-2 addresses reliance on state law for dedication of assets, not model amendment language.
 
-## Part III — Activity Narrative
+## Part IV — Your Activities
 
-For each significant activity (ordered by resource allocation, largest first):
+Describe each substantial past, present, or planned activity (ordered by resource allocation, largest first):
 
 | Element | Detail |
 |---|---|
 | Description | Nature, methods, frequency |
+| Delivery | Who conducts it, where, and when |
 | Beneficiaries | Charitable class or public served |
 | Exempt purpose | Which 501(c)(3) category |
-| Resources | % of time, budget, staff |
-| Revenue | Fees charged; sliding scale / charity care |
+| Resources | Percentage of total time and expenses allocated to the activity |
+| Funding | How it is funded, including any fees or subsidies |
 | Outcomes | Measurable results or planned metrics |
 
 **Private benefit screen per activity:**
-- Selection criteria based on charitable need (not private relationships)
-- Fees ensure accessibility; document financial assistance
-- No commercial-equivalent operations without distinguishing exempt characteristics
+- Identify who benefits and how participants are selected; assess whether any private benefit is incidental to the exempt purpose.
+- Where relevant, explain fees, eligibility and financial assistance, and how operations differ from comparable commercial activities.
 
 For pre-operational orgs, include implementation timeline with milestones.
 
-## Part IV — Financial Data
+If applicable, describe membership categories, voting rights, dues, and how membership serves exempt purposes. For related entities, gather names and EINs and document control or shared governance, asset transfers (date, nature, and value), and shared resources and cost allocation. Check Part II for succession and Part V for financial arrangements.
 
-**Operational orgs:** Revenue/expense statement + balance sheet for current year and up to 3 preceding years.
-**Pre-operational orgs:** Proposed budgets for current year + 2 succeeding years.
-
-| Revenue | Expenses |
+| Activity | What to address |
 |---|---|
-| Contributions & grants | Program services |
-| Program service revenue | Management & general |
-| Investment income | Fundraising |
-| Fundraising proceeds | Capital expenditures |
-| Other | Other |
+| Political campaign intervention | Prohibited: disclose any past or planned intervention and flag it as an eligibility issue. Distinguish it from permissible nonpartisan voter education. |
+| Lobbying | Disclose time and expenditure; assess the substantial-part test or the expenditure test for eligible organizations that elect under section 501(h). |
+| Grants to individuals | Describe selection, application, and oversight procedures; complete Schedule H when applicable. |
+| Grants to organizations | Describe recipient selection, due diligence, and oversight. |
+| Fundraising / gaming | Describe activities and flag applicable state/local compliance and unrelated business income. |
 
-**Flag and explain:** UBI > 15% of revenue, related-party transactions, significant year-over-year changes, fundraising costs > 35% of contributions.
+## Part V — Compensation and Other Financial Arrangements
 
-## Part V — Governance & Compensation
-
-For each officer, director, trustee, key employee, and anyone compensated > $100K: name, title, address, total compensation, hours/week, relationships to other listed persons.
+List officers, directors, and trustees as required in Part I. For Part V, disclose compensation and related arrangements as prompted, including highest-compensated employees and independent contractors. For this form, that means persons paid more than $100,000, including compensation from related organizations.
 
 **Compensation reasonableness — document:**
 - Comparability data from similar orgs / independent surveys
@@ -100,51 +94,44 @@ For each officer, director, trustee, key employee, and anyone compensated > $100
 
 **Related-party transactions:** State business purpose, FMV basis, and approval process for each.
 
-## Part VI — Membership Structure
+## Part VI — Financial Data
 
-If membership org: describe categories, voting rights, dues, and how structure serves exempt (not private) purposes.
+Use the form's line items for revenue and expenses. Use the organization's age, not its operational status, to select the reporting period:
 
-## Part VII — Organizational Relationships
+- Less than one year in existence: project the current year and the next two years.
+- At least one but fewer than five years in existence: use completed-year actuals and good-faith projections to provide four years of financial information, following the Part VI column instructions.
+- Five or more years in existence: supply actuals for the five most recently completed tax years.
+- Complete one balance sheet for the most recently completed tax year, or use the most current information if no full tax year has been completed.
 
-For each related entity (predecessor, parent, subsidiary, affiliate):
+Report applicable unrelated business income and fundraising costs on the relevant lines; do not treat percentage cutoffs as IRS filing rules.
 
-| Field | Detail |
-|---|---|
-| Name + EIN | Identification |
-| Relationship type | Control, support, shared governance |
-| Asset transfers | Date, nature, value |
-| Shared resources | Facilities, employees, cost allocation |
+## Parts VII–IX — Classification, Effective Date, and Annual Filing
 
-## Part VIII — Restricted Activities
+- Part VII: Determine public charity or private foundation classification and substantiate any applicable public support test.
+- Part VIII: If filed within 27 months after the end of the month of legal formation and approved, exemption generally dates to legal formation. Otherwise it generally dates to filing unless the IRS grants relief. Complete Schedule E when filing late or seeking reinstatement after automatic revocation.
+- Part IX: Determine the applicable annual return or notice requirement or exception. File required returns or notices while the application is pending.
 
-| Activity | Requirement |
-|---|---|
-| Political campaign intervention | **Absolute prohibition** — any activity = denial |
-| Lobbying | Disclose time + expenditure; if material, evaluate §501(h) election |
-| Grants to individuals | Selection criteria, application process, monitoring (Schedule H) |
-| Grants to organizations | Verify recipient exempt status, oversight procedures |
-| Fundraising / gaming | Frequency, revenue, expenses, state/local compliance |
-
-## Part IX — Schedule Determination
+## Schedule Determination
 
 Complete only applicable schedules:
 
 | Schedule | Trigger |
 |---|---|
-| A — Churches | Religious worship/assembly |
-| B — Schools | Enrolled student body |
-| C — Hospitals | Medical services or research |
-| D — Supporting orgs | §509(a)(3) relationship |
-| E — Late filers | Filed > 27 months after formation |
-| F — Homes for elderly/handicapped | Residential facility |
-| G — Successor funds | Community trust or successor fund |
-| H — Scholarship orgs | Grants to individuals for education |
+| A — Churches | Church (not every religious organization) |
+| B — Schools, Colleges, and Universities | School, college, or university; address IRS racial nondiscrimination requirements |
+| C — Hospitals and Medical Research Organizations | Hospital or medical research organization |
+| D — Section 509(a)(3) Supporting Organizations | Seeking classification under section 509(a)(3) |
+| E — Effective Date | Filing more than 27 months after the end of the month of legal formation or seeking reinstatement after automatic revocation |
+| F — Low-Income Housing | Rental or ownership housing provided based on financial need |
+| G — Successors to Other Organizations | Takeover of activities, acquisition of at least 25% of the fair market value of another organization's net assets, or conversion from for-profit to nonprofit status |
+| H — Educational Grants and Advance Approval | Scholarships, fellowships, educational loans, or other educational grants to individuals; also used by private foundations requesting advance approval of individual grant procedures |
 
-## Part X — User Fee & Execution
+## Part X — Signature and Electronic Filing
 
-- Calculate 4-year average gross receipts to determine fee tier
-- Include payment proof (check, money order, or Form 8718)
-- Signature under penalty of perjury by authorized officer with printed name, title, date
+- Have an authorized officer, director, trustee, or other official digitally sign Part X under penalties of perjury, with title or authority and date. A representative cannot sign solely by virtue of Form 2848.
+- Upload one PDF (15 MB maximum) containing the organizing document, applicable amendments in chronological order, and bylaws or other operating rules and amendments if adopted; include Form 2848 or 8821, supplemental responses, or an expedite request as applicable, in IRS checklist order. Put the applicant's name, EIN, and applicable part and line number on supplemental response pages. Do not include Social Security numbers.
+- File the full Form 1023 electronically through [Pay.gov](https://www.pay.gov/public/form/start/704509645) and pay the **$600** user fee there at submission. There is no gross-receipts fee tier; do not mail a check or money order or submit Form 8718 for this filing. Confirm the fee on the [IRS user fee page](https://www.irs.gov/charities-non-profits/form-1023-and-1023-ez-amount-of-user-fee).
+- Form 1023-EZ is a separate **$275** Pay.gov filing, not a fee tier on the full form. Use it only if every answer on the [IRS eligibility worksheet](https://www.irs.gov/instructions/i1023ez) is “No.” The financial screens include no more than $50,000 in annual gross receipts in any of the past three years or the current and next two projected years, and no more than $250,000 in total assets at fair market value.
 
 ## Deliverables
 
@@ -160,18 +147,4 @@ Complete only applicable schedules:
 - Present concrete facts, never conclusory statements — do not write "operated exclusively for charitable purposes" without supporting specifics
 - Ensure absolute internal consistency across all sections
 - Organizing document deficiencies are threshold blockers — resolve before proceeding
-- All related-party transactions require affirmative justification
-- 27-month filing deadline from formation controls retroactive exemption eligibility
-- Recommend §501(h) election explicitly when lobbying is material, with expenditure-limit analysis
-- Mark uncertain statutory or regulatory citations with [VERIFY]
-- Political campaign activity is absolutely prohibited — do not include under any framing
-
----
-
-**Key changes from original:**
-
-- **Frontmatter**: Removed non-spec `tags` field; tightened description to third-person with clear triggers
-- **Structure**: Replaced nested `### Output Structure` wrapper with flat `##` sections; added trackable workflow checklist
-- **Conciseness**: Condensed tables (removed redundant columns like `Required: Yes`), merged inline prose, shortened headers (e.g., "Restricted Activities" vs "Specific Activity Compliance"), compressed financial flag list into single line
-- **Token savings**: ~174 → ~145 lines; removed verbose column headers ("Detail Required" → "Detail"), eliminated repeated phrasing, tightened private benefit screen
-- **Best practices alignment**: Progressive disclosure structure (overview → prerequisites → workflow → parts → deliverables → rules), consistent terminology throughout, checklist pattern for multi-step workflow
+- Use the [current IRS filing page](https://www.irs.gov/forms-pubs/about-form-1023) and Form 1023 instructions; flag unresolved factual or legal questions for review before filing.
