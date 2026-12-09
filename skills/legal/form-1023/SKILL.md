@@ -50,6 +50,7 @@ Extract and verify against organizing documents:
 
 - [ ] Organizing document limits purposes to those in section 501(c)(3) and does not expressly empower the organization to engage, other than insubstantially, in activities that do not further exempt purposes.
 - [ ] Assets are permanently dedicated to a section 501(c)(3) purpose or to federal, state, or local government for a public purpose. Verify whether applicable law supplies this dedication if the document does not.
+- [ ] If the applicant is an LLC, verify under [IRS Notice 2021-56](https://www.irs.gov/pub/irs-drop/n-21-56.pdf) that every member is a section 501(c)(3) organization, a governmental unit, or a wholly owned instrumentality of a state or political subdivision thereof. Flag any LLC with an individual member as ineligible for recognition under section 501(c)(3).
 
 If deficient, draft amendments using the model clauses in the [IRS Form 1023 instructions](https://www.irs.gov/instructions/i1023). Rev. Proc. 82-2 addresses reliance on state law for dedication of assets, not model amendment language.
 
