@@ -152,7 +152,7 @@ Gather before drafting:
 ### 13. Export Controls
 
 - Software subject to EAR (15 C.F.R. Parts 730–774 [VERIFY]); ITAR if defense application
-- User represents: not in embargoed country (Cuba, Iran, North Korea, Syria, Crimea/Donetsk/Luhansk — verify current OFAC/BIS lists); not on SDN, Denied Persons, or Entity List
+- User represents: not in embargoed country (Cuba, Iran, North Korea, Crimea/Donetsk/Luhansk — verify current OFAC/BIS lists); not on SDN, Denied Persons, or Entity List
 - No export/re-export without required licenses
 - Violation = material breach → immediate termination; user indemnifies
 
