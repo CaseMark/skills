@@ -1,0 +1,9 @@
+{
+  "name": "agentskills-legal",
+  "description": "Search CaseMark legal, medical, finance, capital markets, and case.dev skills on demand.",
+  "author": { "name": "CaseMark" },
+  "homepage": "https://agentskills.legal",
+  "repository": "https://github.com/CaseMark/skills",
+  "license": "Apache-2.0",
+  "network": { "hosts": ["raw.githubusercontent.com"] }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "casemark-skills",
+  "description": "Find and load workflows from the public CaseMark skills catalog.",
+  "owner": { "name": "CaseMark" },
+  "plugins": [
+    {
+      "name": "agentskills-legal",
+      "source": "./plugins/agentskills-legal",
+      "description": "Search and load CaseMark workflows locally."
+    }
+  ]
+}

@@ -16,6 +16,28 @@ This repository contains five categories of skills:
 
 ### Claude Code
 
+Run these commands in Claude Code:
+
+```text
+/plugin marketplace add CaseMark/skills
+/plugin install agentskills-legal@casemark-skills
+/reload-plugins
+```
+
+The plugin installs one router skill, `/agentskills-legal:legal-workflow-search`. It uses the bundled [search script](plugins/agentskills-legal/skills/legal-workflow-search/scripts/search.sh) to rank workflows from all five categories on demand. No MCP server or API key is required.
+
+From a checkout, run the same script in any Bash environment with curl and awk:
+
+```bash
+bash plugins/agentskills-legal/skills/legal-workflow-search/scripts/search.sh "deposition summary" 5
+```
+
+The script downloads a static index over HTTPS from GitHub, ranks it locally with BM25, and prints each result's slug, vertical, score, description, and raw SKILL.md URL. Search terms are never sent to GitHub. The GitHub marketplace is separate from the Claude directory.
+
+After editing canonical skill files, run `node scripts/build-legal-workflow-index.js` to refresh the public index. CI checks that it matches the catalog.
+
+To install individual skills without the plugin:
+
 ```bash
 # Clone the repo
 git clone https://github.com/CaseMark/skills.git
