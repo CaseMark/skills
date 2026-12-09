@@ -1,6 +1,7 @@
 {
   "name": "agentskills-legal",
-  "description": "Search CaseMark legal, medical, finance, capital markets, and case.dev skills on demand.",
+  "version": "1.1.0",
+  "description": "Find CaseMark workflows for legal practice, litigation, and the case.dev platform.",
   "author": { "name": "CaseMark" },
   "homepage": "https://agentskills.legal",
   "repository": "https://github.com/CaseMark/skills",
