@@ -10,8 +10,6 @@ function directories(dir) {
 }
 
 function stem(word) {
-  if (word.length >= 5 && /ies$/.test(word)) return word.slice(0, -3) + 'y'
-  if (word.length >= 5 && /(sses|shes|ches|xes|zes)$/.test(word)) return word.slice(0, -2)
   if (word.length >= 4 && /s$/.test(word) && !/(ss|us|is)$/.test(word)) return word.slice(0, -1)
   return word
 }

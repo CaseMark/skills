@@ -12,9 +12,7 @@ export CASEMARK_SEARCH_QUERY="$1"
 rank() {
   LC_ALL=C awk -v limit="${2:-5}" -v base="${base%/}" '
     function stem(word) {
-      if (length(word) >= 5 && word ~ /ies$/) sub(/ies$/, "y", word)
-      else if (length(word) >= 5 && word ~ /(sses|shes|ches|xes|zes)$/) sub(/es$/, "", word)
-      else if (length(word) >= 4 && word ~ /s$/ && word !~ /(ss|us|is)$/) sub(/s$/, "", word)
+      if (length(word) >= 4 && word ~ /s$/ && word !~ /(ss|us|is)$/) sub(/s$/, "", word)
       return word
     }
     BEGIN {
