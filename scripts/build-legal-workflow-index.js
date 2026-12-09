@@ -9,8 +9,15 @@ function directories(dir) {
     .filter(entry => entry.isDirectory()).map(entry => entry.name).sort()
 }
 
+function stem(word) {
+  if (word.length >= 5 && /ies$/.test(word)) return word.slice(0, -3) + 'y'
+  if (word.length >= 5 && /(sses|shes|ches|xes|zes)$/.test(word)) return word.slice(0, -2)
+  if (word.length >= 4 && /s$/.test(word) && !/(ss|us|is)$/.test(word)) return word.slice(0, -1)
+  return word
+}
+
 function tokens(text) {
-  return (text.toLowerCase().match(/[a-z0-9]+/g) || []).join(' ')
+  return (text.toLowerCase().match(/[a-z0-9]+/g) || []).map(stem).join(' ')
 }
 
 const rows = []

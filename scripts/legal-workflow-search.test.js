@@ -15,6 +15,7 @@ const env = {
 
 for (const [query, expected] of [
   ['deposition summary', 'deposition-summary'],
+  ['summarize depositions', 'deposition-summary'],
   ['medical chronology', 'medical-record-chronology'],
   ['demand letter', 'demand-letter']
 ]) {
