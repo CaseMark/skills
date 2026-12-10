@@ -6,7 +6,22 @@
     {
       "name": "agentskills-legal",
       "source": "./plugins/agentskills-legal",
-      "description": "Search and load CaseMark workflows locally."
+      "description": "Find legal practice, litigation, and case.dev workflows."
+    },
+    {
+      "name": "agentskills-med",
+      "source": "./plugins/agentskills-med",
+      "description": "Find clinical, healthcare, and medical research workflows."
+    },
+    {
+      "name": "agentskills-finance",
+      "source": "./plugins/agentskills-finance",
+      "description": "Find financial analysis, accounting, and risk workflows."
+    },
+    {
+      "name": "agentskills-capital",
+      "source": "./plugins/agentskills-capital",
+      "description": "Find capital markets, dealmaking, and institutional investing workflows."
     }
   ]
 }

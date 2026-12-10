@@ -1,0 +1,9 @@
+{
+  "name": "agentskills-med",
+  "version": "1.0.0",
+  "description": "Find CaseMark workflows for clinical care, healthcare operations, and medical research.",
+  "author": { "name": "CaseMark" },
+  "repository": "https://github.com/CaseMark/skills",
+  "license": "Apache-2.0",
+  "network": { "hosts": ["raw.githubusercontent.com"] }
+}

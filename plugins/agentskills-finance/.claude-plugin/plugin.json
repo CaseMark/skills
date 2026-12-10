@@ -1,0 +1,9 @@
+{
+  "name": "agentskills-finance",
+  "version": "1.0.0",
+  "description": "Find CaseMark workflows for financial analysis, accounting, treasury, risk, and compliance.",
+  "author": { "name": "CaseMark" },
+  "repository": "https://github.com/CaseMark/skills",
+  "license": "Apache-2.0",
+  "network": { "hosts": ["raw.githubusercontent.com"] }
+}

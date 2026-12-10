@@ -12,6 +12,7 @@ export CASEMARK_SEARCH_QUERY="$1"
 rank() {
   LC_ALL=C awk -v limit="${2:-5}" -v base="${base%/}" '
     function stem(word) {
+      if (word ~ /^(summaries|summari[sz](e[ds]?|ing|ations?))$/) return "summary"
       if (length(word) >= 4 && word ~ /s$/ && word !~ /(ss|us|is)$/) sub(/s$/, "", word)
       return word
     }
@@ -62,5 +63,5 @@ rank() {
 if [[ -n ${CASEMARK_SKILLS_INDEX:-} ]]; then
   rank "$@" < "$CASEMARK_SKILLS_INDEX"
 else
-  curl -fsSL --compressed --max-time 60 "${base%/}/scripts/legal-workflow-index.tsv" | rank "$@"
+  curl -fsSL --compressed --max-time 60 "${base%/}/scripts/indexes/legal.tsv" | rank "$@"
 fi

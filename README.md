@@ -16,25 +16,54 @@ This repository contains five categories of skills:
 
 ### Claude Code
 
-Run these commands in Claude Code:
+Add the marketplace in Claude Code, install the plugins you want, then run `/reload-plugins`:
 
 ```text
 /plugin marketplace add CaseMark/skills
 /plugin install agentskills-legal@casemark-skills
+/plugin install agentskills-med@casemark-skills
+/plugin install agentskills-finance@casemark-skills
+/plugin install agentskills-capital@casemark-skills
 /reload-plugins
 ```
 
-The plugin installs one router skill, `/agentskills-legal:legal-workflow-search`. It uses the bundled [search script](plugins/agentskills-legal/skills/legal-workflow-search/scripts/search.sh) to rank workflows from all five categories on demand. No MCP server or API key is required.
+If you installed the original all-in-one plugin, run `/plugin update agentskills-legal@casemark-skills` before reloading. The old plugin uses a retired index URL.
 
-From a checkout, run the same script in any Bash environment with curl and awk:
+| Plugin | Router skill | Catalog |
+|--------|--------------|---------|
+| `agentskills-legal` | `/agentskills-legal:legal-workflow-search` | Legal practice and case.dev |
+| `agentskills-med` | `/agentskills-med:medical-workflow-search` | Clinical care and healthcare |
+| `agentskills-finance` | `/agentskills-finance:finance-workflow-search` | Finance, accounting, and financial risk |
+| `agentskills-capital` | `/agentskills-capital:capital-workflow-search` | Capital markets, transactions, and institutional investing |
+
+Each plugin includes one router skill and downloads only its own index. From a checkout, run the bundled script in a Bash environment with curl and awk:
 
 ```bash
 bash plugins/agentskills-legal/skills/legal-workflow-search/scripts/search.sh "deposition summary" 5
 ```
 
-The script downloads a static index over HTTPS from GitHub, ranks it locally with BM25, and prints each result's slug, vertical, score, description, and raw SKILL.md URL. Search terms are never sent to GitHub. The GitHub marketplace is separate from the Claude directory.
+The script downloads a static index over HTTPS from GitHub, ranks it locally with BM25, and prints each result's slug, vertical, score, description, and raw SKILL.md URL. No MCP server or API key is required, and search terms are never sent to GitHub. The GitHub marketplace is separate from the Claude directory.
 
-After editing canonical skill files, run `node scripts/build-legal-workflow-index.js` to refresh the public index. CI checks that it matches the catalog.
+### Search without a shell
+
+Para or another JavaScript app can import [workflow-search.mjs](scripts/workflow-search.mjs) and run the same search without Bash, curl, awk, or a hosted search API. The module uses standard `fetch` in browsers and Node.js 20+:
+
+```js
+import { searchWorkflows } from './scripts/workflow-search.mjs'
+
+const hits = await searchWorkflows({ vertical: 'med', query: 'acute stroke', limit: 5 })
+if (hits.length) {
+  const response = await fetch(hits[0].url)
+  if (!response.ok) throw new Error(`Could not load skill: ${response.status}`)
+  const skillMarkdown = await response.text()
+}
+```
+
+The supported indexes are `legal`, `med`, `finance`, and `capital`. The `legal` index also includes the case.dev catalog. Apps that already cache an index can pass its TSV text to `rankWorkflows(index, query)` to search without another fetch.
+
+After editing canonical skills or the shell template, run `node scripts/build-workflow-indexes.mjs`. CI checks both the indexes and the generated plugin scripts.
+
+### Install individual skills
 
 To install individual skills without the plugin:
 
